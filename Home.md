@@ -1,4 +1,12 @@
-[Kubeflow](https://www.kubeflow.org/) is a machine learning (ML) toolkit that is dedicated to making deployments of ML workflows on Kubernetes simple, portable, and scalable. Kubeflow pipelines are reusable end-to-end ML workflows built using the Kubeflow Pipelines SDK.
+## What is Kubeflow Pipelines?
+
+Kuebeflow Pipelines is the platform for building and deploying portable and scalable end-to-end ML workflows, based on containers. 
+Kubeflow Pipelines consist of:
+* User interface for managing and tracking experiments, jobs, and runs
+* Engine for scheduling multi-step ML workflows
+* SDK for defining and manipulating pipelines and components
+* Notebooks for interacting with the system using the SDK
+
 
 ## Getting started
 
