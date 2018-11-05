@@ -26,7 +26,7 @@ At the top right of each node is an icon indicating its status, e.g. Succeeded, 
 Clicking on a node will highlight it and open a resizable panel from the right of the page displaying the name of the run and containing its own three tabs: `Artifacts`, `Task Configuration`, and `Logs`.
 
 #### Artifacts
-Artifacts are any [Viewers](https://github.com/googleprivate/ml/wiki/Output-Viewers) associated with a given component. There are many kinds of Viewers including: TensorBoard instances (accessible via link), a confusion matrix, an ROC curve, a simple table, user-defined HTML,  and more.
+Artifacts are any [Viewers](https://github.com/kubeflow/pipelines/wiki/Output-Viewers) associated with a given component. There are many kinds of Viewers including: TensorBoard instances (accessible via link), a confusion matrix, an ROC curve, a simple table, user-defined HTML,  and more.
 
 #### Task Configuration
 This simple view includes the status, start time, and finish time of the step along with its inputs and outputs if any.

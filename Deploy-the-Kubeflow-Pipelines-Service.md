@@ -37,14 +37,14 @@ gcloud container clusters create $CLUSTER_NAME \
 ```
 Here we choose the `cloud-platform` scope so the cluster can invoke GCP APIs. You can find all the options for creating a cluster in [here](https://cloud.google.com/sdk/gcloud/reference/container/clusters/create). 
 
-Next, grant your user account permission to create new cluster roles. This step is necessary because installing Kubeflow pipelines includes installing a few [clusterroles](https://github.com/googleprivate/ml/search?utf8=%E2%9C%93&q=clusterrole+path%3Aml-pipeline%2Fml-pipeline&type=). 
+Next, grant your user account permission to create new cluster roles. This step is necessary because installing Kubeflow pipelines includes installing a few [clusterroles](https://github.com/kubeflow/pipelines/search?utf8=%E2%9C%93&q=clusterrole+path%3Aml-pipeline%2Fml-pipeline&type=). 
 ```bash
 kubectl create clusterrolebinding ml-pipeline-admin-binding --clusterrole=cluster-admin --user=$(gcloud config get-value account)
 ```
  
 ## Deploy Kubeflow pipelines
 
-Go to the [release page](https://github.com/googleprivate/ml/releases) to find a version of the pipelines library. Deploy Kubeflow pipelines to your cluster.
+Go to the [release page](https://github.com/kubeflow/pipelines/releases) to find a version of the pipelines library. Deploy Kubeflow pipelines to your cluster.
 
 For example:
 ```bash
@@ -75,7 +75,7 @@ If you are using local console instead of Cloud Shell, you can access the Kubefl
 
 ## Run your first pipeline
 
-Follow the [samples README](https://github.com/googleprivate/ml/blob/master/samples/kubeflow-tf/README.md) to compile a sample and deploy your first pipeline.  
+Follow the [samples README](https://github.com/kubeflow/pipelines/blob/master/samples/kubeflow-tf/README.md) to compile a sample and deploy your first pipeline.  
 
 ## Disable usage reporting
 

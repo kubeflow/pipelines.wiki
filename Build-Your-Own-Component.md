@@ -1,4 +1,4 @@
-This page is for advanced users. It describes how to build your own pipeline components. For an easier start, try [building a pipeline with the provided samples](https://github.com/googleprivate/ml/wiki/Build-a-Pipeline).
+This page is for advanced users. It describes how to build your own pipeline components. For an easier start, try [building a pipeline with the provided samples](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline).
 
 ## Requirements
 
@@ -7,7 +7,7 @@ Install [docker](https://www.docker.com/get-docker).
 ## Step One: Create a container for each component
 
 In most cases, you need to create your own container image that includes your program. See the [container 
-building examples](https://github.com/googleprivate/ml/blob/master/components). (In the directory, go to any subdirectory and then go to “containers” directory.)
+building examples](https://github.com/kubeflow/pipelines/blob/master/components). (In the directory, go to any subdirectory and then go to “containers” directory.)
 
 If your component creates some outputs to be fed as inputs to the downstream components, each output has 
 to be a string and needs to be written to a separate local text file by the container image. 
@@ -93,4 +93,4 @@ args go first and keyword args go next.
 should all be of that type. The default values will show up in the Pipeline UI but can be overwritten.
 
 
-See [an example](https://github.com/googleprivate/ml/blob/master/samples/xgboost-spark/xgboost-training-cm.py).
+See [an example](https://github.com/kubeflow/pipelines/blob/master/samples/xgboost-spark/xgboost-training-cm.py).

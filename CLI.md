@@ -24,7 +24,7 @@ $ git config --global --remove-section url."https://${GITHUB_TOKEN}:x-oauth-basi
 ```
 Run the following command to install the CLI: 
 ```bash
-$ go get -u github.com/googleprivate/ml/backend/src/cmd/ml
+$ go get -u github.com/kubeflow/pipelines/backend/src/cmd/ml
 ```
 Make sure that $GOPATH/bin is in your PATH environment variable: 
 ```bash

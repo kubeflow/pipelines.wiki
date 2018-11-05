@@ -10,9 +10,9 @@ Kubeflow Pipelines consist of:
 
 ## Getting started
 
-* [Deploy the Kubeflow Pipelines service to GKE](https://github.com/googleprivate/ml/wiki/Deploy-the-Kubeflow-Pipelines-Service).
+* [Deploy the Kubeflow Pipelines service to GKE](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service).
 * Run Pipeline samples
-* [Build and deploy your pipeline](https://github.com/googleprivate/ml/wiki/Build-a-Pipeline).
+* [Build and deploy your pipeline](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline).
 
 ## Overview of the Kubeflow pipelines service
 
@@ -68,12 +68,12 @@ def xgb_train_pipeline(
 
 ## The above pipeline after you've uploaded it
 
-![Job](https://github.com/googleprivate/ml/blob/master/docs/images/job.png)
+![Job](https://github.com/kubeflow/pipelines/blob/master/docs/images/job.png)
 
 ## The runtime execution graph of the pipeline
 
-![Graph](https://github.com/googleprivate/ml/blob/master/docs/images/graph.png)
+![Graph](https://github.com/kubeflow/pipelines/blob/master/docs/images/graph.png)
 
 ## Outputs from the pipeline
 
-![Output](https://github.com/googleprivate/ml/blob/master/docs/images/output.png)
+![Output](https://github.com/kubeflow/pipelines/blob/master/docs/images/output.png)

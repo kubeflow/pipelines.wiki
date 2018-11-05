@@ -17,4 +17,4 @@ This page offers two views into the jobs scheduled in the cluster:
 The job's details page shows its configurations (description, parameter values.. etc), as well as a list of its scheduled runs. A job's configurations are shared among its runs.
 
 ## Examine Run
-Clicking a run in the run list (either inside a job, or in the top-level flat list of runs) takes you to view this [run's details](https://github.com/googleprivate/ml/wiki/Examining-a-Run).
+Clicking a run in the run list (either inside a job, or in the top-level flat list of runs) takes you to view this [run's details](https://github.com/kubeflow/pipelines/wiki/Examining-a-Run).

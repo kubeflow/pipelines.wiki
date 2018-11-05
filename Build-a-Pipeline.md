@@ -37,7 +37,7 @@ export PATH=MINICONDA_PATH/bin:$PATH
  
 ## Install the Kubeflow Pipelines SDK
  
-Go to the [release page](https://github.com/googleprivate/ml/releases). Choose the latest version of the Kubeflow Pipelines SDK (`dsl` and `dsl-compiler`). Download the source code zip and decompress it. 
+Go to the [release page](https://github.com/kubeflow/pipelines/releases). Choose the latest version of the Kubeflow Pipelines SDK (`dsl` and `dsl-compiler`). Download the source code zip and decompress it. 
 
 Run the following:
 
@@ -72,4 +72,4 @@ Upload the generated `.tar.gz` file through the Kubeflow pipelines UI.
 
 ## Advanced: Build your own components
 
-See how to [build your own pipeline components](https://github.com/googleprivate/ml/wiki/Build-Your-Own-Component).
+See how to [build your own pipeline components](https://github.com/kubeflow/pipelines/wiki/Build-Your-Own-Component).
