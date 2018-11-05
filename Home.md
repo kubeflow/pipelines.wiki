@@ -10,7 +10,8 @@ Kubeflow Pipelines consist of:
 
 ## Getting started
 
-* Follow the guide to [deploy the Kubeflow pipelines service](https://github.com/googleprivate/ml/wiki/Deploy-the-Kubeflow-Pipelines-Service).
+* [Deploy the Kubeflow Pipelines service to GKE](https://github.com/googleprivate/ml/wiki/Deploy-the-Kubeflow-Pipelines-Service).
+* Run Pipeline samples
 * [Build and deploy your pipeline](https://github.com/googleprivate/ml/wiki/Build-a-Pipeline).
 
 ## Overview of the Kubeflow pipelines service
