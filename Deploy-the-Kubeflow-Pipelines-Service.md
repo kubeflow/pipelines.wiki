@@ -42,16 +42,16 @@ Next, grant your user account permission to create new cluster roles. This step 
 kubectl create clusterrolebinding ml-pipeline-admin-binding --clusterrole=cluster-admin --user=$(gcloud config get-value account)
 ```
  
-## Deploy Kubeflow pipelines
+## Deploy Kubeflow Pipelines
 
 Go to the [release page](https://github.com/kubeflow/pipelines/releases) to find a version of the pipelines library. Deploy Kubeflow pipelines to your cluster.
 
 For example:
 ```bash
-PIPELINE_VERSION=0.0.27
+PIPELINE_VERSION=0.0.42
 kubectl create -f https://storage.googleapis.com/ml-pipeline/release/$PIPELINE_VERSION/bootstrapper.yaml
 ```
-By running `kubectl get job`, you should see a job created that deploys Kubeflow pipelines along with all dependencies in the cluster.
+By running `kubectl get job`, you should see a job created that deploys Kubeflow pipelines along with all dependencies in the cluster. Wait for the number of successful job runs to reach 1:
 ```
 NAME                      DESIRED   SUCCESSFUL   AGE
 deploy-ml-pipeline-wjqwt  1         1            9m
