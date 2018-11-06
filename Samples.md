@@ -1,4 +1,4 @@
-This page describes how to use the provided samples to create a pipeline for deployment in Kubeflow.
+This page describes how to use the provided [Kubeflow pipeline samples](https://github.com/kubeflow/pipelines/tree/master/samples) to create a pipeline for deployment in Kubeflow.
 
 ## Setup
 * Create a python3 envionronment. 
@@ -47,7 +47,7 @@ After successful installation the command "dsl-compile" should be added to your 
 
 ## Compile the samples
 
-The sample pipelines are represented as Python code. To run these samples, you need to compile them, and then upload the output to the Pipeline system from the web UI. 
+The [Kubeflow pipeline samples](https://github.com/kubeflow/pipelines/tree/master/samples) are represented as Python code. To run these samples, you need to compile them, and then upload the output to the Pipeline system from the web UI. 
 
 ```bash
 dsl-compile --py [path/to/py/file] --output [path/to/output/tar.gz]
