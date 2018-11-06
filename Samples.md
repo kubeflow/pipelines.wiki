@@ -41,30 +41,26 @@ export PATH=MINICONDA_PATH/bin:$PATH
 * Install DSL library and DSL compiler
  
 ```bash
-cd [ML_REPO_DIRECTORY]
-pip install ./dsl/ --upgrade # The library to specify pipelines with Python.
-pip install ./dsl-compiler/ --upgrade # The compiler that converts pipeline code into the form required by the pipeline system.
- ```
+pip install https://storage.googleapis.com/ml-pipeline/release/0.0.26/kfp-0.0.26.tar.gz --upgrade
+```
 After successful installation the command "dsl-compile" should be added to your PATH.
 
 ## Compile the samples
-The sample pipelines are represented as Python code. To run these samples, you need to compile them, and then upload the output to the Pipeline system from web UI. 
-<!--- 
-In the future, we will build the compiler into the pipeline system such that these python files are immediately deployable.
---->
+
+The sample pipelines are represented as Python code. To run these samples, you need to compile them, and then upload the output to the Pipeline system from the web UI. 
 
 ```bash
-dsl-compile --py [path/to/py/file] --output [path/to/output/yaml]
+dsl-compile --py [path/to/py/file] --output [path/to/output/tar.gz]
 ```
 
 For example:
 
 ```bash
-dsl-compile --py [ML_REPO_DIRECTORY]/samples/basic/sequential.py --output [ML_REPO_DIRECTORY]/samples/basic/sequential.yaml
+dsl-compile --py [ML_REPO_DIRECTORY]/samples/basic/sequential.py --output [ML_REPO_DIRECTORY]/samples/basic/sequential.tar.gz
 ```
 
 ## Deploy the samples
-Upload the generated yaml file through the ML pipeline UI.
+Upload the generated `.tar.gz` file through the ML pipeline UI.
 
 ## Optional for advanced users: Building Your Own Components
 
