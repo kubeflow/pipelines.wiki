@@ -11,8 +11,7 @@ Kubeflow Pipelines consist of:
 ## Getting started
 
 * [Deploy the Kubeflow Pipelines service to GKE](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service).
-* Run Pipeline samples
-* [Build and deploy your pipeline](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline).
+* [Build a pipeline and run the pipeline samples](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline).
 
 ## Overview of the Kubeflow pipelines service
 
