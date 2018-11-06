@@ -7,12 +7,12 @@ Install [docker](https://www.docker.com/get-docker).
 ## Step One: Create a container for each component
 
 In most cases, you need to create your own container image that includes your program. See the [container 
-building examples](https://github.com/kubeflow/pipelines/blob/master/components). (In the directory, go to any subdirectory and then go to “containers” directory.)
+building examples](https://github.com/kubeflow/pipelines/blob/master/components). (In the directory, go to any subdirectory and then go to the `containers` directory.)
 
-If your component creates some outputs to be fed as inputs to the downstream components, each output has 
-to be a string and needs to be written to a separate local text file by the container image. 
+If your component creates some outputs to be fed as inputs to the downstream components, each output must 
+be a string and must be written to a separate local text file by the container image. 
 For example, if a trainer component needs to output the trained model path, it writes the path into a 
-local file “/output.txt”. In the python class (in step three), you have the chance to specify how to map the content 
+local file `/output.txt`. In the Python class (in step three), you have the chance to specify how to map the content 
 of local files to component outputs.
 
 <!---[TODO]: Add how to produce UI metadata.--->
@@ -39,15 +39,15 @@ class ConfusionMatrixOp(kfp.dsl.ContainerOp):
 ```
 
 Note:
-* Each component needs to inherit from kfp.dsl.ContainerOp.
-* If you already defined ENTRYPOINT in the container image, you don’t have to provide “command” unless you want to override it.
-* In the init arguments, there can be python native types (such as str, int) and “kfp.dsl.PipelineParam” 
-types. Each kfp.dsl.PipelineParam represents a parameter whose value is usually only known at run time. It might be a pipeline 
+* Each component needs to inherit from `kfp.dsl.ContainerOp`.
+* If you already defined ENTRYPOINT in the container image, you don’t need to provide `command` unless you want to override it.
+* In the init arguments, there can be Python native types (such as str, int) and `kfp.dsl.PipelineParam` 
+types. Each `kfp.dsl.PipelineParam` represents a parameter whose value is usually only known at run time. It might be a pipeline 
 parameter whose value is provided at pipeline run time by user, or can be an output from an upstream component. 
-In the above case, “predictions” and “output_path” are kfp.dsl.PipelineParams.
+In the above case, `predictions` and `output_path` are `kfp.dsl.PipelineParam` types.
 * Although value of each PipelineParam is only available at run time, you can still use them inline the 
 argument (note the “%s”). It means at run time the argument will contain the value of the param inline.
-* “File_outputs” lists a map between labels and local file paths. In the above case, the content of '/output.txt' is gathered as a string output of the operator. To reference the output in code:
+* `file_outputs` lists a map between labels and local file paths. In the above case, the content of `/output.txt` is gathered as a string output of the operator. To reference the output in code:
 
 ```python
 op = ConfusionMatrixOp(...)
@@ -87,10 +87,10 @@ def train(
 Note:
 
 * **@kfp.dsl.pipeline** is a required decoration including “name” and "description" properties.
-* Input arguments will show up as pipeline parameters in the Pipeline system web UI. As a python rule, positional 
+* Input arguments will show up as pipeline parameters in the pipelines web UI. As a Python rule, positional 
 args go first and keyword args go next.
-* Each function argument is of type kfp.dsl.PipelineParam. The default values 
-should all be of that type. The default values will show up in the Pipeline UI but can be overwritten.
+* Each function argument is of type `kfp.dsl.PipelineParam`. The default values 
+should all be of that type. The default values will show up in the pipelines UI but can be overwritten.
 
 
 See [an example](https://github.com/kubeflow/pipelines/blob/master/samples/xgboost-spark/xgboost-training-cm.py).
