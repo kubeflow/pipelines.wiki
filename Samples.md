@@ -1,4 +1,4 @@
-# ML Pipeline Services - Authoring Guideline
+This page describes how to use the provided samples to create a pipeline for deployment in Kubeflow.
 
 ## Setup
 * Create a python3 envionronment. 
