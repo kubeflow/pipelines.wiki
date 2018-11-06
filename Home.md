@@ -1,7 +1,7 @@
 ## What is Kubeflow Pipelines?
 
-Kuebeflow Pipelines is the platform for building and deploying portable and scalable end-to-end ML workflows, based on containers. 
-Kubeflow Pipelines consist of:
+Kubeflow Pipelines is the platform for building and deploying portable and scalable end-to-end ML workflows, based on containers. 
+The Kubeflow Pipelines platform consists of:
 * User interface for managing and tracking experiments, jobs, and runs
 * Engine for scheduling multi-step ML workflows
 * SDK for defining and manipulating pipelines and components
@@ -13,7 +13,7 @@ Kubeflow Pipelines consist of:
 * [Deploy the Kubeflow Pipelines service to GKE](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service).
 * [Build a pipeline and run the pipeline samples](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline).
 
-## Overview of the Kubeflow pipelines service
+## Goals of the Kubeflow pipelines service
 
 The Kubeflow pipelines service has the following goals:
 
