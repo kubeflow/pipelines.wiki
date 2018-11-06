@@ -83,7 +83,7 @@ If you want to turn off the usage report, you can download the bootstrapper file
 
 For example, download bootstrapper
 ```bash
-PIPELINE_VERSION=0.0.19
+PIPELINE_VERSION=0.0.42
 curl https://storage.googleapis.com/ml-pipeline/release/$PIPELINE_VERSION/bootstrapper.yaml --output bootstrapper.yaml
 ```
 and then update argument in the file
@@ -103,7 +103,7 @@ To uninstall Kubeflow pipelines, download the bootstrapper file and change the a
 
 For example, download bootstrapper
 ```bash
-PIPELINE_VERSION=0.0.19
+PIPELINE_VERSION=0.0.42
 curl https://storage.googleapis.com/ml-pipeline/release/$PIPELINE_VERSION/bootstrapper.yaml --output bootstrapper.yaml
 ```
 and then update argument in the file
