@@ -75,7 +75,7 @@ If you are using local console instead of Cloud Shell, you can access the Kubefl
 
 ## Run your first pipeline
 
-Follow the [samples README](https://github.com/kubeflow/pipelines/blob/master/samples/kubeflow-tf/README.md) to compile a sample and deploy your first pipeline.  
+Follow the [samples guide](https://github.com/kubeflow/pipelines/wiki/Samples) to compile a sample and deploy your first pipeline.  
 
 ## Disable usage reporting
 
