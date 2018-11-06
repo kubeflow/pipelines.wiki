@@ -36,19 +36,12 @@ export PATH=MINICONDA_PATH/bin:$PATH
 ```
  
 ## Install the Kubeflow Pipelines SDK
- 
-Go to the [release page](https://github.com/kubeflow/pipelines/releases). Choose the latest version of the Kubeflow Pipelines SDK (`dsl` and `dsl-compiler`). Download the source code zip and decompress it. 
 
 Run the following:
 
 ```bash
-cd $EXTRACTED_DIRECTORY
-pip install ./dsl/ --upgrade # The library to specify pipelines with Python.
-pip install ./dsl-compiler/ --upgrade # The compiler that converts pipeline code into the form required by the pipeline system.
- ```
- 
-Note: if you prefer adding "--user" in installation of `dsl-compiler`, please also run "export PATH=~/.local/bin:$PATH".
-Note: if you are feeling adventurous and want the latest, just git clone the repo and install dsl and dsl-compiler from there.
+pip install https://storage.googleapis.com/ml-pipeline/release/0.0.26/kfp-0.0.26.tar.gz --upgrade
+```
 
 After successful installation the command "dsl-compile" should be added to your PATH.
 
