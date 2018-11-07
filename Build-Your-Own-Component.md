@@ -123,3 +123,6 @@ should all be of that type. The default values will show up in the pipelines UI 
 
 
 See [an example](https://github.com/kubeflow/pipelines/blob/master/samples/xgboost-spark/xgboost-training-cm.py).
+
+#### Build your own lightweight components from python functions
+See [Lightweight python components](https://github.com/kubeflow/pipelines/wiki/Lightweight-python-components)
