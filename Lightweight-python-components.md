@@ -21,4 +21,4 @@ There are several requirements for the component function:
 * To build a component with multiple output values, use python's [typing.NamedTuple](https://docs.python.org/3/library/typing.html#typing.NamedTuple) type hint syntax: ```NamedTuple('MyFunctionOutputs', [('output_name_1', type), ('output_name_2', float)])``` (The `NamedTuple` class is already imported, so that it can be used in the function declaration.)
 
 ### Tutotrials:
-See the [Lightweight Python components - basics](https://github.com/kubeflow/pipelines/blob/a03e3d6d2e3dcd44dcc11557541ecbaa79085dcf/samples/notebooks/Lightweight%20Python%20components%20-%20basics.ipynb) notebook for an example on creating lightweight python components and using them in a pipeline.
+See the [Lightweight Python components - basics](https://github.com/kubeflow/pipelines/blob/master/samples/notebooks/Lightweight%20Python%20components%20-%20basics.ipynb) notebook for an example on creating lightweight python components and using them in a pipeline.
