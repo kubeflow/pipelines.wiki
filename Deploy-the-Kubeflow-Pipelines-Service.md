@@ -48,7 +48,7 @@ Go to the [release page](https://github.com/kubeflow/pipelines/releases) to find
 
 For example:
 ```bash
-PIPELINE_VERSION=0.0.42
+PIPELINE_VERSION=0.1.1
 kubectl create -f https://storage.googleapis.com/ml-pipeline/release/$PIPELINE_VERSION/bootstrapper.yaml
 ```
 By running `kubectl get job`, you should see a job created that deploys Kubeflow pipelines along with all dependencies in the cluster. Wait for the number of successful job runs to reach 1:
