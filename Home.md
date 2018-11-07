@@ -25,23 +25,24 @@ The Kubeflow pipelines service has the following goals:
 
 ```python
 
-@mlp.pipeline(
+@dsl.pipeline(
   name='XGBoost Trainer',
   description='A trainer that does end-to-end distributed training for XGBoost models.'
 )
 def xgb_train_pipeline(
     output,
     project,
-    region=PipelineParam(value='us-central1'),
-    train_data=PipelineParam(value='gs://ml-pipeline-playground/sfpd/train.csv'),
-    eval_data=PipelineParam(value='gs://ml-pipeline-playground/sfpd/eval.csv'),
-    schema=PipelineParam(value='gs://ml-pipeline-playground/sfpd/schema.json'),
-    target=PipelineParam(value='resolution'),
-    rounds=PipelineParam(value=200),
-    workers=PipelineParam(value=2),
+    region='us-central1',
+    train_data='gs://ml-pipeline-playground/sfpd/train.csv',
+    eval_data='gs://ml-pipeline-playground/sfpd/eval.csv',
+    schema='gs://ml-pipeline-playground/sfpd/schema.json',
+    target='resolution',
+    rounds=200,
+    workers=2,
+    true_label='ACTION',
 ):
   delete_cluster_op = DeleteClusterOp('delete-cluster', project, region)
-  with mlp.ExitHandler(exit_op=delete_cluster_op):
+  with dsl.ExitHandler(exit_op=delete_cluster_op):
     create_cluster_op = CreateClusterOp('create-cluster', project, region, output)
 
     analyze_op = AnalyzeOp('analyze', project, region, create_cluster_op.output, schema,
@@ -61,8 +62,7 @@ def xgb_train_pipeline(
     confusion_matrix_op = ConfusionMatrixOp('confusion-matrix', predict_op.output,
                                             '%s/{{workflow.name}}/confusionmatrix' % output)
 
-    roc_op = RocOp('roc', predict_op.output, '%s/{{workflow.name}}/roc' % output)
-
+    roc_op = RocOp('roc', predict_op.output, true_label, '%s/{{workflow.name}}/roc' % output)
 ```
 
 ## The above pipeline after you've uploaded it
