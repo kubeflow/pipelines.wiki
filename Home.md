@@ -46,23 +46,28 @@ def xgb_train_pipeline(
     create_cluster_op = CreateClusterOp('create-cluster', project, region, output)
 
     analyze_op = AnalyzeOp('analyze', project, region, create_cluster_op.output,
-                           schema, train_data, '%s/{{workflow.name}}/analysis' % output)
+                           schema, train_data,
+                           '%s/{{workflow.name}}/analysis' % output)
 
-    transform_op = TransformOp('transform', project, region, create_cluster_op.output,
-                               train_data, eval_data, target, analyze_op.output,
+    transform_op = TransformOp('transform', project, region,
+                               create_cluster_op.output, train_data, eval_data,
+                               target, analyze_op.output,
                                '%s/{{workflow.name}}/transform' % output)
 
-    train_op = TrainerOp('train', project, region, create_cluster_op.output, transform_op.outputs['train'],
-                         transform_op.outputs['eval'], target, analyze_op.output, workers,
+    train_op = TrainerOp('train', project, region, create_cluster_op.output,
+                         transform_op.outputs['train'],transform_op.outputs['eval'],
+                         target, analyze_op.output, workers,
                          rounds, '%s/{{workflow.name}}/model' % output)
 
-    predict_op = PredictOp('predict', project, region, create_cluster_op.output, transform_op.outputs['eval'],
-                           train_op.output, target, analyze_op.output, '%s/{{workflow.name}}/predict' % output)
+    predict_op = PredictOp('predict', project, region, create_cluster_op.output,
+                           transform_op.outputs['eval'], train_op.output, target,
+                           analyze_op.output, '%s/{{workflow.name}}/predict' % output)
 
     confusion_matrix_op = ConfusionMatrixOp('confusion-matrix', predict_op.output,
                                             '%s/{{workflow.name}}/confusionmatrix' % output)
 
-    roc_op = RocOp('roc', predict_op.output, true_label, '%s/{{workflow.name}}/roc' % output)
+    roc_op = RocOp('roc', predict_op.output, true_label,
+                   '%s/{{workflow.name}}/roc' % output)
 ```
 
 ## The above pipeline after you've uploaded it
