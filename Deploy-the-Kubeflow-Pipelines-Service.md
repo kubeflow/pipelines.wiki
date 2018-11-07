@@ -2,7 +2,7 @@ This page guides you through the steps to deploy Kubeflow, including the Kubeflo
 
 ## Requirements
 
-This guide assume you already have a [GCP project](https://cloud.google.com/resource-manager/docs/creating-managing-projects). You can use [Cloud Shell](https://cloud.google.com/shell/docs/quickstart) to run all the commands in this guide. 
+This guide assumes that you already have a [GCP project](https://cloud.google.com/resource-manager/docs/creating-managing-projects). You can use [Cloud Shell](https://cloud.google.com/shell/docs/quickstart) to run all the commands in this guide. 
 
 Alternatively, if you prefer to install and interact with GKE from your local machine, make sure you have [gcloud CLI](https://cloud.google.com/sdk/) and [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/#download-as-part-of-the-google-cloud-sdk) installed locally.
  
