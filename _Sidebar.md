@@ -28,6 +28,5 @@
 
   * [Tests](https://github.com/kubeflow/pipelines/wiki/Tests)
   * [Frontend](https://github.com/kubeflow/pipelines/wiki/Frontend)
-  * [CRD](https://github.com/kubeflow/pipelines/wiki/Pipeline-CRD)
 
 </details> 
