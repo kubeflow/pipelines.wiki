@@ -45,8 +45,8 @@ def xgb_train_pipeline(
   with dsl.ExitHandler(exit_op=delete_cluster_op):
     create_cluster_op = CreateClusterOp('create-cluster', project, region, output)
 
-    analyze_op = AnalyzeOp('analyze', project, region, create_cluster_op.output, schema,
-                           train_data, '%s/{{workflow.name}}/analysis' % output)
+    analyze_op = AnalyzeOp('analyze', project, region, create_cluster_op.output,
+                           schema, train_data, '%s/{{workflow.name}}/analysis' % output)
 
     transform_op = TransformOp('transform', project, region, create_cluster_op.output,
                                train_data, eval_data, target, analyze_op.output,
