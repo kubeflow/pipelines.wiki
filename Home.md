@@ -61,10 +61,12 @@ def xgb_train_pipeline(
 
     predict_op = PredictOp('predict', project, region, create_cluster_op.output,
                            transform_op.outputs['eval'], train_op.output, target,
-                           analyze_op.output, '%s/{{workflow.name}}/predict' % output)
+                           analyze_op.output,
+                           '%s/{{workflow.name}}/predict' % output)
 
-    confusion_matrix_op = ConfusionMatrixOp('confusion-matrix', predict_op.output,
-                                            '%s/{{workflow.name}}/confusionmatrix' % output)
+    cm_op = ConfusionMatrixOp('confusion-matrix',
+                              predict_op.output,
+                              '%s/{{workflow.name}}/confusionmatrix' % output)
 
     roc_op = RocOp('roc', predict_op.output, true_label,
                    '%s/{{workflow.name}}/roc' % output)
