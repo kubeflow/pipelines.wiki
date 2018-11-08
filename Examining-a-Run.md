@@ -27,15 +27,15 @@ Pipelines generally consist of a number of components, and the graph shows the s
 
 At the top right of each node is an icon indicating its status. For example, Succeeded, Running, Failed, or Skipped. A node can be skipped when its parent contains a conditional and is indicated by a gray triangle pointing towards a vertical line.
 
-Clicking on a node highlights it and opens a resizable panel from the right of the page displaying the name of the run and containing its own three tabs: **Artifacts**, **Task Configuration**, and **Logs**.
+Clicking on a node highlights it and opens a resizable panel from the right of the page displaying the name of the run and containing its own three tabs: **Artifacts**, **Input/Output**, and **Logs**.
 
 #### Artifacts
 
 Artifacts are any [viewers](https://github.com/kubeflow/pipelines/wiki/Output-Viewers) associated with a given component. There are many kinds of viewers including: TensorBoard instances (accessible via link), a confusion matrix, an ROC curve, a simple table, user-defined HTML,  and more.
 
-#### Task configuration
+#### Input/Output
 
-This simple view includes the status, start time, and finish time of the step along with its inputs and outputs if any.
+This simple view includes the inputs and outputs of the node, if any.
 
 #### Logs
 
@@ -43,4 +43,4 @@ This tab displays the Kubernetes pod logs associated with the selected component
 
 ## The config
 
-This is a main view within the **Run Details** page and consists of some basic information about the run such as its status, creation time, start time, finish time, run duration, and the pipeline parameters it was run with.
+This is a main view within the **Run Details** page and consists of some basic information about the run such as its status, creation time, start time, finish time, duration, and the pipeline parameters it was run with.
