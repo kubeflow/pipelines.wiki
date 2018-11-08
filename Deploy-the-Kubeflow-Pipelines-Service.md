@@ -48,7 +48,7 @@ Go to the [release page](https://github.com/kubeflow/pipelines/releases) to find
 
 For example:
 ```bash
-PIPELINE_VERSION=0.1.1
+PIPELINE_VERSION=0.1.2
 kubectl create -f https://storage.googleapis.com/ml-pipeline/release/$PIPELINE_VERSION/bootstrapper.yaml
 ```
 By running `kubectl get job`, you should see a job created that deploys Kubeflow pipelines along with all dependencies in the cluster. Wait for the number of successful job runs to reach 1:
@@ -64,14 +64,12 @@ kubectl logs $(kubectl get pods -l job-name=[JOB_NAME] -o jsonpath='{.items[0].m
 By default, the Kubeflow pipelines service is deployed with usage collection turned on. 
 We use [Spartakus](https://github.com/kubernetes-incubator/spartakus) which does not report any personal identifiable information (PII).
 
-When deployment is successful, forward its port to visit the Kubeflow pipelines UI:
+When deployment is successful, forward a local port to visit the Kubeflow pipelines UI dashboard:
 ```bash
 export NAMESPACE=kubeflow
 kubectl port-forward -n ${NAMESPACE} $(kubectl get pods -n ${NAMESPACE} --selector=service=ambassador -o jsonpath='{.items[0].metadata.name}') 8080:80
 ```
-If you are using Cloud Shell, you can view the UI by opening the [web preview](https://cloud.google.com/shell/docs/using-web-preview#previewing_the_application) button ![alt text](https://cloud.google.com/shell/docs/images/web-preview-button.png) and navigating to /pipeline URL. Make sure the preview is set to port 8080.
-
-If you are using local console instead of Cloud Shell, you can access the Kubeflow Pipelines UI at [localhost:8080/pipeline](http://localhost:8080/pipeline).
+Open your browser and point to [localhost:8080/pipeline](http://localhost:8080/pipeline).
 
 ## Run your first pipeline
 
