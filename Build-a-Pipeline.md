@@ -67,7 +67,7 @@ pip3 install https://storage.googleapis.com/ml-pipeline/release/0.1.1/kfp.tar.gz
 
 After successful installation the command "dsl-compile" should be added to your PATH.
 
-## Compile the samples
+### Compile the samples
 
 The pipelines are written in Python, but they must be compiled to an intermediate representation before submitting to the Kubeflow pipelines service.
 
@@ -81,7 +81,7 @@ For example:
 dsl-compile --py [ML_REPO_DIRECTORY]/samples/basic/sequential.py --output [ML_REPO_DIRECTORY]/samples/basic/sequential.tar.gz
 ```
 
-## Deploy the samples
+### Deploy the samples
 
 Upload the generated `.tar.gz` file through the Kubeflow pipelines UI.
 
