@@ -1,8 +1,8 @@
-A run is a single execution of a pipeline job. You can examine the configuration, status, outputs, execution graph, and logs from the **Run Details** page in the [Kubeflow pipelines UI](https://github.com/kubeflow/pipelines/wiki/Using-the-UI).
+A run is a single execution of a pipeline. You can examine the configuration, status, outputs, execution graph, and logs from the **Run Details** page in the [Kubeflow pipelines UI](https://github.com/kubeflow/pipelines/wiki/Using-the-UI).
 
 ## Navigating to a run's details page
 
-Find and double-click on the run you are interested in, either by finding and double-clicking on its associated job in the **Job List** page, or directly via the **Show all runs** tab of the **Job List** page.
+Find and click the name of the run you are interested in, either from its containing experiment, or in the **Show all runs** tab of the **Experiments** page.
 
 The **Run Details** page shows the following information:
 * A toolbar with a breadcrumb and some action buttons
@@ -11,9 +11,9 @@ The **Run Details** page shows the following information:
 
 ## The toolbar
 
-The breadcrumb at the top of the page should now read: **All Jobs > [your job] > [this run]** with an icon to the left of the run name indicating its status. For example, _Succeeded_, _Running_, _Failed_. Each of these elements of the breadcrumb is clickable and can be used to navigate.
+The breadcrumb at the top of the page should now read: **Experiments > [experiment name] > [run name]** with an icon to the left of the run name indicating its status. For example, _Succeeded_, _Running_, _Failed_. Each of these elements of the breadcrumb is clickable and can be used to navigate.
 
-The **Clone** button takes you to the **Create a Job** form with the same pipeline selected and all of the parameters set to the same values as the run you are looking at, and the schedule set to **Run right away**. You can edit everything, but only need to fill in the **Job Name** and **Description** before deploying.
+The **Clone** button takes you to the **Create new run** form with the same pipeline selected and all of the parameters set to the same values as the run you are looking at. You can edit everything, but only need to fill in the **run name** and make sure a pipeline is selected before deploying.
 
 The **Refresh** button retrieves the latest information from the back end, updating all elements on the page.
 
