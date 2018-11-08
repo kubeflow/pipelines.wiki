@@ -78,7 +78,7 @@ def xgb_train_pipeline(
 
 ## The runtime execution graph of the pipeline
 
-![Graph](https://github.com/kubeflow/pipelines/blob/master/docs/images/graph.png)
+![Graph](https://github.com/kubeflow/pipelines/blob/master/docs/images/run.png)
 
 ## Outputs from the pipeline
 
