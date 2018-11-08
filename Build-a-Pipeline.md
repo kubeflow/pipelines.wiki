@@ -14,7 +14,7 @@ Note: The notebooks don't work on Jupyters outside the same cluster, because the
 
 
 
-## Create a python3 environment
+## Command Line Experience
 
 **Python 3.5 or above is required**. If you don't have Python3 set up, we suggest the following steps
 to install [Miniconda](https://conda.io/miniconda.html).
