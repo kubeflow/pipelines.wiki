@@ -1,5 +1,7 @@
 This page describes how to author pipelines and components, and submit them to the Pipeline system to run.
 
+## Notebook Experience
+
 We suggest using JupyterHub that is installed in the same cluster as the pipeline system to author pipelines and components. Below are the steps.
 
 * Following [instructions](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service) to deploy a Pipeline cluster and run kubectl proxy to connect to the cluster. You should see Pipelines UI.
