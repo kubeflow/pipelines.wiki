@@ -57,7 +57,7 @@ export PATH=MINICONDA_PATH/bin:$PATH
 
 ```
  
-## Install the Kubeflow Pipelines SDK
+### Install the Kubeflow Pipelines SDK
 
 Run the following:
 
