@@ -23,4 +23,4 @@ image containing the production bundle and the server pieces. In order to run
 this image, you'll need to port forward 3000, and pass the environment
 variables `ML_PIPELINE_SERVICE_HOST` and
 `ML_PIPELINE_SERVICE_PORT` with the details of the API server, which
-you can run using `npm run api` separately.
+you can run using `npm run mock:api` separately.
