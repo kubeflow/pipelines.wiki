@@ -1,4 +1,17 @@
-This page describes how to create a pipeline for deployment in Kubeflow, using the provided sample pipelines.
+This page describes how to author pipelines and components, and submit them to the Pipeline system to run.
+
+We suggest using JupyterHub that is installed in the same cluster as the pipeline system to author pipelines and components. Below are the steps.
+
+* Following [instructions](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service) to deploy a Pipeline cluster and run kubectl proxy to connect to the cluster. You should see Pipelines UI.
+* Click "Notebooks" in the left menu. If it is the first time you visit JupyterHub, you need to sign in with any user name (password can be blank). Then you need to click "Spawn" button to create a new instance. After a few minutes, you will see Jupyter UI.
+* Download the notebook from https://github.com/kubeflow/pipelines/tree/master/samples/notebooks.
+* Upload the notebooks from Jupyter UI.
+
+Open the uploaded notebooks and make sure you are on Python3 (Python version at top right corner). You can run the notebooks now.
+
+Note: The notebooks don't work on Jupyters outside the same cluster, because the Python library it uses communicates with Pipeline system through in-cluster service names.
+
+
 
 ## Create a python3 environment
 
