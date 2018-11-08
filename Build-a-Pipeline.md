@@ -4,7 +4,7 @@ We suggest using JupyterHub that is installed in the same cluster as the pipelin
 
 * Following [instructions](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service) to deploy a Pipeline cluster and run kubectl proxy to connect to the cluster. You should see Pipelines UI.
 * Click "Notebooks" in the left menu. If it is the first time you visit JupyterHub, you need to sign in with any user name (password can be blank). Then you need to click "Spawn" button to create a new instance. After a few minutes, you will see Jupyter UI.
-* Download the notebook from https://github.com/kubeflow/pipelines/tree/master/samples/notebooks.
+* Download the notebooks from https://github.com/kubeflow/pipelines/tree/master/samples/notebooks.
 * Upload the notebooks from Jupyter UI.
 
 Open the uploaded notebooks and make sure you are on Python3 (Python version at top right corner). You can run the notebooks now.
