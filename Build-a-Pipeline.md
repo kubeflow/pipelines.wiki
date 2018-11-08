@@ -62,7 +62,7 @@ export PATH=MINICONDA_PATH/bin:$PATH
 Run the following:
 
 ```bash
-pip3 install https://storage.googleapis.com/ml-pipeline/release/0.1.1/kfp.tar.gz --upgrade
+pip3 install https://storage.googleapis.com/ml-pipeline/release/0.1.2/kfp.tar.gz --upgrade
 ```
 
 After successful installation the command "dsl-compile" should be added to your PATH.
