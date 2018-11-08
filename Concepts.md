@@ -8,24 +8,26 @@ A description of a machine learning (ML) workflow, including all of its differen
 
 A building block in the pipeline template; self-contained user code that performs one step in the pipeline, such as preprocessing, transformation, training… etc. A component must be packaged as a [Docker image](https://docs.docker.com/get-started/).
 
-## Job
-
-A copy of the pipeline with all fields (parameters) specified, plus an optional [pipeline trigger](#pipeline-trigger). The pipelines system generates a job when you deploy the pipeline. A job with a recurring trigger runs  periodically. You can enable/disable the trigger from the UI.
+## Experiment
+A workspace where you can try different configurations of your pipelines. You can use experiments to organize your runs to logical groups. Experiments can contain arbitrary runs, and you can add [recurring runs](#recurring-run-config) there as well.
 
 ## Run
 
-A single execution of a pipeline job. A job with a certain [trigger](#pipeline-trigger) type causes multiple runs to start. Runs comprise an immutable log of all experiments that you attempt. Runs are designed to be self-contained to allow for reproducibility.
+A single execution of a pipeline. Runs comprise an immutable log of all experiments that you attempt, and are designed to be self-contained to allow for reproducibility. You can track the progress of a run by looking at its details page, where you can see its runtime graph, as well as output artifacts and logs for each of its steps.
 
-## Pipeline trigger
+## Recurring Run Config
 
-You select one of multiple types of triggers to tell the system when a job should schedule its runs:
-- Run right away: for starting a one-off run.
-- Periodic: for an interval-based scheduling of runs (for example: every 2 hours, every 50 minutes).
+A copy of the pipeline with all fields (parameters) specified, plus a [run trigger](#run-trigger). You can start a recurring run inside any experiment, and it will periodically start a new copy of the run config. You can enable/disable the recurring run from the UI.
+
+## Run trigger
+
+You select one of multiple types of triggers to tell the system when a recurring run config spawns a new run:
+- Periodic: for an interval-based scheduling of runs (for example: every 2 hours or every 45 minutes).
 - Cron: for specifying cron semantics for scheduling runs. The UI also has an option for you to manually enter a cron expression.
 
 ## Step
 
-An execution of one of the components in the pipeline. The relationship of a step to its component is much like that of a job to its pipeline: an instantiation relationship. In a complex pipeline, components can execute multiple times in loops, or conditionally after resolving an if/else like clause in the pipeline code.
+An execution of one of the components in the pipeline. The relationship of a step to its component is much like that of a run to its pipeline: an instantiation relationship. In a complex pipeline, components can execute multiple times in loops, or conditionally after resolving an if/else like clause in the pipeline code.
 
 ## Step output artifacts
 
