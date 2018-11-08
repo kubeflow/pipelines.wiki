@@ -30,4 +30,4 @@ This page offers two views into the runs scheduled in the cluster:
 
 ## Examine a run
 
-Clicking a run in the run list (either inside a job, or in the top-level flat list of runs) takes you to view this [run's details](https://github.com/kubeflow/pipelines/wiki/Examining-a-Run).
+Clicking a run in the run list (either inside an experiment, or in the top-level flat list of runs) takes you to view this [run's details](https://github.com/kubeflow/pipelines/wiki/Examining-a-Run).
