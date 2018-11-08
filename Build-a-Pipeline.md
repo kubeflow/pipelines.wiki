@@ -5,7 +5,9 @@ This page describes how to author pipelines and components, and submit them to t
 We suggest using JupyterHub that is installed in the same cluster as the pipeline system to author pipelines and components. Steps:
 
 * Following [instructions](https://github.com/kubeflow/pipelines/wiki/Deploy-the-Kubeflow-Pipelines-Service) to deploy a Pipeline cluster and run kubectl proxy to connect to the cluster. You should see Pipelines UI.
-* Click "Notebooks" in the left menu. If it is the first time you visit JupyterHub, you need to sign in with any user name (password can be blank). Then click "Spawn" button to create a new instance. After a few minutes, you will see Jupyter UI.
+
+* Click "Notebooks" in the left menu. If it is the first time you visit JupyterHub, you need to sign in with any user name (password can be blank). Then click "Spawn" button to create a new instance. After a few minutes, you will see Jupyter UI. You can switch to the Jupyter Lab UI by changing "/tree" to "/lab" in the URL. 
+
 * Download the notebooks from https://github.com/kubeflow/pipelines/tree/master/samples/notebooks. Upload these notebooks from Jupyter UI (In Jupyter, go to tree view and find the "upload" button in the top right area).
 
 Open the uploaded notebooks and make sure you are on Python3 (Python version at top right corner in the notebook view). You can run the notebooks now.
