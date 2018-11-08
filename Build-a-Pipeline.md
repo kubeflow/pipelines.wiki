@@ -18,7 +18,7 @@ Notebooks:
 
 * [Lightweight python components](https://github.com/kubeflow/pipelines/blob/master/samples/notebooks/Lightweight%20Python%20components%20-%20basics.ipynb): it demonstrates building simple Python3 based components and using them in a pipeline with fast iterations. Going this route, building a component does not require building a docker container so it is faster, but the container image may not be self contained because the source code is not built into the container.
 
-
+By following the notebooks you will learn how to build pipelines and components with Python DSL.
 
 ## Command Line Experience
 
