@@ -1,6 +1,8 @@
 # Components
 
-Component is a pipeline part that has metadata (name, description), interface (inputs/outputs) and implementation (e.g. Docker container image and command line arguments).
+Component consists of interface (inputs/outputs), implementation (e.g. Docker container image and command line arguments) and metadata (name, description).
+
+Components can be instantiated inside the [pipeline function](Pipeline) to create tasks.
 
 There are multiple ways to author components:
 
