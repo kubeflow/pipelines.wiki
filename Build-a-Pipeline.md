@@ -22,6 +22,8 @@ Notebooks:
 
 ## Command Line Experience
 
+If prefer the traditional command line experience, it is also possible to set up things yourself. But for now you won't be able to use Python SDK to submit pipelines to cluster. Nor can you build container images using the SDK. DSL Compiler works as usual.
+
 **Python 3.5 or above is required**. If you don't have Python3 set up, we suggest the following steps
 to install [Miniconda](https://conda.io/miniconda.html).
  
