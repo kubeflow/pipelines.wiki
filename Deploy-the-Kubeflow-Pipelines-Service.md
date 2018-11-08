@@ -73,7 +73,10 @@ Open your browser and point to [localhost:8080/pipeline](http://localhost:8080/p
 
 ## Run your first pipeline
 
-Follow the [samples guide](https://github.com/kubeflow/pipelines/wiki/Samples) to compile a sample and deploy your first pipeline.  
+Navigate to the Pipelines section in the UI, create a new experiment and run a sample pipeline. 
+For the project name parameter - please use your GCP project name. 
+
+To build your own pipelines - please see the [SDK guide](https://github.com/kubeflow/pipelines/wiki/Build-a-Pipeline)
 
 ## Disable usage reporting
 
