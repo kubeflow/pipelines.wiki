@@ -14,9 +14,9 @@ On the experiment's details page, you can click the **Create new run** button. F
 
 The next section is the pipeline's parameters form. This form is generated automatically based on the selected pipeline. (You can try out different pipelines using the pipeline picker dialog.) After you fill in these parameters (some are filled in automatically, if the pipeline author provides default values), you can click the **Create** button to start the run, this will take you back to the experiment's details page.
 
-## Create recurring run
+## Create recurring runs
 
-In the experiment's details page, you can also click the **Create recurring run** button. This takes you through a similar flow as the create run, but here you can choose the kind of trigger that should be used to spawn the runs.. You can specify **Maximum concurrent runs** to limit the number of runs launched in parallel. This can be helpful if the pipeline is expected to run for a long period of time, and is triggered to run frequently.
+In the experiment's details page, you can also click the **Create recurring run** button. This takes you through a similar flow as the create run, but here you can choose the kind of trigger that should be used to spawn the runs. You can specify **Maximum concurrent runs** to limit the number of runs launched in parallel. This can be helpful if the pipeline is expected to run for a long period of time, and is triggered to run frequently.
 
 ## List runs and recurring runs
 
