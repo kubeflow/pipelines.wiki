@@ -82,4 +82,6 @@ def xgb_train_pipeline(
 
 ## Outputs from the pipeline
 
-![Output](https://github.com/kubeflow/pipelines/blob/master/docs/images/output.png)
+![Prediction Output](https://github.com/kubeflow/pipelines/blob/master/docs/images/predict.png)
+![Confusion Matrix Output](https://github.com/kubeflow/pipelines/blob/master/docs/images/cm.png)
+![ROC Output](https://github.com/kubeflow/pipelines/blob/master/docs/images/roc.png)
