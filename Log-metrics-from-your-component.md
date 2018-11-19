@@ -21,3 +21,5 @@ See the [full example](https://github.com/kubeflow/pipelines/blob/master/compone
 
 ## Visualize Metrics
 To visualize metrics, open the experiment runs page in pipeline UI. The top 3 metrics will be displayed as columns for each run. Use the compare runs UI to display the full metrics.
+
+![run metrics](https://github.com/kubeflow/pipelines/raw/master/docs/images/metric.png)
