@@ -126,3 +126,6 @@ See [an example](https://github.com/kubeflow/pipelines/blob/master/samples/xgboo
 
 #### Build your own lightweight components from python functions
 See [Lightweight python components](https://github.com/kubeflow/pipelines/wiki/Lightweight-python-components)
+
+#### Log metrics from your component
+See [Log metrics from your component](https://github.com/kubeflow/pipelines/wiki/Log-metrics-from-your-component)
