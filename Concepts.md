@@ -15,7 +15,7 @@ A workspace where you can try different configurations of your pipelines. You ca
 
 A single execution of a pipeline. Runs comprise an immutable log of all experiments that you attempt, and are designed to be self-contained to allow for reproducibility. You can track the progress of a run by looking at its details page, where you can see its runtime graph, as well as output artifacts and logs for each of its steps.
 
-## Recurring Run Config
+## Recurring run config
 
 A copy of the pipeline with all fields (parameters) specified, plus a [run trigger](#run-trigger). You can start a recurring run inside any experiment, and it will periodically start a new copy of the run config. You can enable/disable the recurring run from the UI.
 
