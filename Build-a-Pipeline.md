@@ -16,7 +16,7 @@ Note: The notebooks don't work on Jupyters outside the same cluster, because the
 
 Notebooks:
 
-* [KubeFlow Pipeline Using TFX OSS Components] (https://github.com/kubeflow/pipelines/blob/master/samples/notebooks/KubeFlow%20Pipeline%20Using%20TFX%20OSS%20Components.ipynb): it demonstrates building a machine learning pipeline based on TFX components. The pipeline includes a TFDV step to infer schema, a TFT preprocessor, a TensorFlow trainer, a TFMA analyzer, and a model deployer which deploys the trained model to tf-serving in the same cluster. It also demonstrates how to build a Python3 based component inside the notebook including building a docker container.
+* [KubeFlow Pipeline Using TFX OSS Components](https://github.com/kubeflow/pipelines/blob/master/samples/notebooks/KubeFlow%20Pipeline%20Using%20TFX%20OSS%20Components.ipynb): it demonstrates building a machine learning pipeline based on TFX components. The pipeline includes a TFDV step to infer schema, a TFT preprocessor, a TensorFlow trainer, a TFMA analyzer, and a model deployer which deploys the trained model to tf-serving in the same cluster. It also demonstrates how to build a Python3 based component inside the notebook including building a docker container.
 
 * [Lightweight python components](https://github.com/kubeflow/pipelines/blob/master/samples/notebooks/Lightweight%20Python%20components%20-%20basics.ipynb): it demonstrates building simple Python3 based components and using them in a pipeline with fast iterations. Going this route, building a component does not require building a docker container so it is faster, but the container image may not be self contained because the source code is not built into the container.
 
