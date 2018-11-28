@@ -1,6 +1,5 @@
-<details><summary>Developer Guide</summary>
+**Developer Guide**
 
   * [Tests](https://github.com/kubeflow/pipelines/wiki/Tests)
   * [Frontend](https://github.com/kubeflow/pipelines/wiki/Frontend)
 
-</details> 
